@@ -1,0 +1,7 @@
+:root{
+    --buttonAccent : #596D48; /*For the button*/
+    --inputDefault : #E5E7EB; /*Input Default border*/
+    --inputInvalid : #f38ba8; 
+    --inputValid : #a6e3a1;
+    --selected :  #89b4fa; 
+}
