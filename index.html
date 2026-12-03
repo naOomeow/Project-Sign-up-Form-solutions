@@ -43,57 +43,59 @@ Honi soit qui mal y pense
             <h2>You <em>know</em> you want to.</h2>
           </div>
           <div id="midForm" class="rightbox">
-            <form method="get" id="form">
+            <form method="post" id="form">
             <!-- replace get with post in real situation -->
             <h2>Let's do this!</h2>
 				<div class="formCol">
 					<div class="formField">
 						<label for="first_name">First Name: </label>
-						<input type="text" name="first_name" id="first_name" />
+						<input type="text" name="first_name" id="first_name"
+						required/>
 					</div>
 	            	<div class="formField">
             			<label for="last_name">Last Name:</label>
-            			<input type="text" name="last_name" id="last_name" />	
+            			<input type="text" name="last_name" id="last_name" required />	
 					</div>
 				</div>
 				<div class="formCol">
 	            	<div class="formField">			
 	    	        	<label for="email">Email :</label>
-    	    	    	<input type="email" name="email" id="email" />
+    	    	    	<input type="email" name="email" id="email" required />
 					</div>	
 					<div class="formField">
 						<label for="phone_num">Phone Number:</label>
-						<input type="tel" name="phone_num" id="phone_num" />
+						<input type="tel" name="phone_num" id="phone_num" required />
 					</div>	
 				</div>
 				<div class="formCol">
 					<div class="formField">
 						<label for="password">Password :</label>
-    					<input type="password" name="password" id="password" />
+    					<input type="password" name="password" id="password" required minlength="8"/>
 					</div>	
 					<div class="formField">
             			<label for="confirm_pass">Confirm Password:</label>
-						<input type="password" name="confirm_pass id="confirm_pass">
+						<input type="password" name="confirm_pass" id="confirm_pass" required minlength="8">
 					</div>
-				</div>	
-            </form>
-          </div>
-          <div id="bottomButton" class="rightbox">
+				</div>
+				
+				<div id="bottomButton" class="rightbox">
             <div>
               <button id="createAccount">Create Account</button>
             </div>
             <div>
               <p>Already have an account? <a href="">Log In</a></p>
             </div>
+          </div>	
+            </form>
           </div>
         </div>
       </div>
     </main>
 
 	<script>
-		const createBtn = querySelector(`#createAccount`);
-		const form = querySelector(`#form`);
-		createBtn.addEventListner(`submit`, (e) => {
+		const createBtn = document.querySelector(`#createAccount`);
+		const form = document.querySelector(`#form`);
+		form.addEventListener(`submit`, (e) => {
 			e.preventDefault();
 			var formData = new FormData(form)
 			console.log(Object.fromEntries(formData))

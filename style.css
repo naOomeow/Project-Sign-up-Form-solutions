@@ -130,7 +130,6 @@ main {
 }
 
 #midForm {
-    box-shadow: 0 10px 10px 3px rgba(0, 0, 0, 0.226);
     padding: 30px;
 }
 
@@ -140,12 +139,12 @@ main {
     flex-direction: column;
     padding-left: 40px;
     gap: 20px;
+
 }
 
 .formCol{
     display: flex;
     gap: 30px;
-
 }
 
 .formField {
@@ -161,16 +160,16 @@ input{
     border: 5px solid var(--inputDefault);
 }
 
-input:focus{
-    border: 5px solid var(--selected);
-}
-
 input:user-valid{
     border: 5px solid var(--inputValid);
 }
 
 input:user-invalid{
     border: 5px solid var(--inputInvalid);
+}
+
+input:focus{
+    border: 5px solid var(--selected);
 }
 
 #bottomButton {
