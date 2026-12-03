@@ -5,3 +5,9 @@
     --inputValid : #a6e3a1;
     --selected :  #89b4fa; 
 }
+
+@font-face {
+    font-family: 'Odin';
+    src: url(/fonts/norse/Norse.otf);
+}
+
